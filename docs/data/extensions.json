@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:39:23.172Z",
+  "updated": "2026-12-01T23:25:25.586Z",
   "extensions": {
     "0cyris/SillyTavern-AskPlayer": {
       "name": "Ask Player",
@@ -137,6 +137,23 @@
       ],
       "inCatalog": false
     },
+    "124kir/perchance-bridge": {
+      "name": "Perchance Bridge",
+      "author": "Community prototype",
+      "version": "0.9.1",
+      "homepage": null,
+      "description": "SillyTavern extension for free browser-based AI image generation with Perchance. No ComfyUI or powerful GPU required.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T14:37:35Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "1432647/sillytavern-jev-sentence-check": {
       "name": "JEV Sentence Check",
       "author": "jev-sentence-check",
@@ -205,6 +222,23 @@
       ],
       "inCatalog": false
     },
+    "1missthesun/SillyTavern-BlueMetal": {
+      "name": "BlueMetal Music",
+      "author": "BlueMetal",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "Background music for SillyTavern chats: scene-aware instrumental tracks from BlueMetal, looped with crossfades. $0.0095 per track.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-24T09:46:45Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "2061849456-create/thirteen-mirrors-inline": {
       "name": "十三镜·万能正文直点",
       "author": "钟玉",
@@ -219,6 +253,108 @@
       "kind": "extension",
       "langs": [
         "zh"
+      ],
+      "inCatalog": false
+    },
+    "250000000001/ST-LPE-Creator-Studio": {
+      "name": "LPE Creator Studio",
+      "author": "local",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "A sillytavern sub-extension based on Lapis Philosophorum Engine, enable creators to make cards easily",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T05:34:15Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "250000000001/ST-LPE-Custom-Panel": {
+      "name": "LPE Custom Panel",
+      "author": "local",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "A sillytavern sub-extension based on Lapis Philosophorum Engine, offer a custom panel for creators to design",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T04:25:33Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "250000000001/ST-LPE-Dynamic-Memory": {
+      "name": "LPE Dynamic Memory",
+      "author": "local",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "A sillytavern sub-extension based on Lapis Philosophorum Engine, for dynamically distributing and sending lorebook",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T17:28:11Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "250000000001/ST-LPE-RPG": {
+      "name": "ST-LPE-RPG",
+      "author": "local",
+      "version": "0.2.0",
+      "homepage": null,
+      "description": "A sillytavern sub-extension based on Lapis Philosophorum Engine, specifically crafted for RPG, fantasy fans",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-29T17:45:37Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "250000000001/ST-LPE-Temporary-NPCs": {
+      "name": "LPE Temporary NPCs",
+      "author": "local",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "A sillytavern sub-extension based on Lapis Philosophorum Engine",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T16:32:58Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "250000000001/ST-LapisPhilosophorumEngine": {
+      "name": "Lapis Philosophorum Engine (LPE)",
+      "author": "local",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "A sillytavern extension that is built for Vexa Preset",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T05:05:32Z",
+      "archived": false,
+      "kind": "unspecified",
+      "langs": [
+        "en"
       ],
       "inCatalog": false
     },
@@ -249,6 +385,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-11-26T13:19:57Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "4229948gsj/ST-Anti-Censorship": {
+      "name": "ST Anti-Censorship v3.0.1",
+      "author": "4229948gsj",
+      "version": "3.0.1",
+      "homepage": null,
+      "description": "SillyTavern Anti-Censorship Extension",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T11:45:25Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -342,6 +495,23 @@
       ],
       "inCatalog": false
     },
+    "ABnerccc/SillyTavern-Roleplay-AntiSlop-Manager": {
+      "name": "Roleplay Anti-Slop Manager",
+      "author": "ABnerccc",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "SillyTavern frontend extension for Chinese roleplay prompts and local repetition detection",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T09:42:29Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "ALeafWolf/st-message-snapshot": {
       "name": "Message Snapshot",
       "author": "AQ",
@@ -357,6 +527,40 @@
       "langs": [
         "en",
         "zh"
+      ],
+      "inCatalog": false
+    },
+    "Aated/ST-Bottom-Console-Fold": {
+      "name": "底部控制台折叠栏",
+      "author": "Bottom Console Fold",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "SillyTavern extension: collapsible triangle toggle bar for bottom console/quick-reply/script buttons (Desktop & Mobile)",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-28T13:47:54Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "Ace2k5/SillyTavern-DraftFlow": {
+      "name": "DraftFlow",
+      "author": "Ace",
+      "version": "0.4.0",
+      "homepage": null,
+      "description": "Gives each character reply one extra audit-and-rewrite pass against the active preset, replaces it in place, and can show the audit, prompt, raw output and inline reasoning.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-20T21:39:43Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
       ],
       "inCatalog": false
     },
@@ -443,6 +647,23 @@
       ],
       "inCatalog": false
     },
+    "Aimagine-life/SillyTavern-Hubris": {
+      "name": "Hubris",
+      "author": "Hubris",
+      "version": "1.0.1",
+      "homepage": null,
+      "description": "Hubris provider extension for SillyTavern: OpenAI-compatible LLM gateway, payment in rubles",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T19:32:24Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "AlexSzeto/scene-transition": {
       "name": "Scene Transition",
       "author": "Alex Szeto",
@@ -457,6 +678,23 @@
       "kind": "extension",
       "langs": [
         "en"
+      ],
+      "inCatalog": false
+    },
+    "AlhenaaS/SillyTavern-Microfiche": {
+      "name": "Microfiche",
+      "author": "AlhenaaS",
+      "version": "0.4.1",
+      "homepage": null,
+      "description": "SillyTavern extension: sends prompt parts (chat history, preset, card, persona, lorebooks) as page images to cut input tokens. Extended edition of cata02222/SillyTavern-Microfiche: fixed lorebook splitting, page viewer with zoom and PNG/JPG/PDF export, notifications, converter tools. AGPL-3.0.",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-10T05:51:29Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
       ],
       "inCatalog": false
     },
@@ -498,13 +736,13 @@
     "AmbasaS2/konggomul-talk": {
       "name": "Konggomul Talk",
       "author": "AmbasaS2",
-      "version": "5.5.12",
+      "version": "5.5.13",
       "homepage": null,
       "description": "A SillyTavern assistant extension that turns the current character into a separate messenger-style chat with multiple role modes.",
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-11-30T14:15:27Z",
+      "lastCommit": "2026-11-30T23:22:42Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -515,13 +753,13 @@
     "AmbasaS2/map": {
       "name": "Map",
       "author": "AmbasaS2",
-      "version": "3.2.16",
+      "version": "3.2.18",
       "homepage": null,
       "description": "A SillyTavern roleplay map extension that turns the current scene into an interactive map of locations, characters, quests, and clues.",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-11-30T14:56:20Z",
+      "lastCommit": "2026-11-30T23:22:51Z",
       "archived": false,
       "kind": "unspecified",
       "langs": [
@@ -532,13 +770,13 @@
     "AmbasaS2/phrase-desk": {
       "name": "Phrase Desk",
       "author": "AmbasaS2",
-      "version": "1.6.16",
+      "version": "1.6.18",
       "homepage": null,
       "description": "A multilingual translation extension for SillyTavern, with optional language-learning tools.",
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-11-30T14:43:00Z",
+      "lastCommit": "2026-11-30T23:22:38Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -631,6 +869,24 @@
       ],
       "inCatalog": false
     },
+    "AndyDingo/fallout-2d20-tracker": {
+      "name": "Fallout 2d20 Tracker",
+      "author": "Vault-Tec TTRPG Tools",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "A SillyTavern Extension for Fallout2d20",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-22T08:05:54Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en",
+        "nl"
+      ],
+      "inCatalog": false
+    },
     "AndyPseudo/Writer-s-Room": {
       "name": "Writer's Room",
       "author": "Assistant & Human",
@@ -678,7 +934,8 @@
       "langs": [
         "en"
       ],
-      "inCatalog": false
+      "inCatalog": false,
+      "gone": true
     },
     "Arczium/ST-Cache-Monitor": {
       "name": "Cache-Monitor",
@@ -704,9 +961,26 @@
       "homepage": null,
       "description": "A SillyTavern extension to increase the prompt cache hit rate when reaching a rolling or full context window.",
       "stars": 6,
-      "forks": 1,
-      "issues": 0,
+      "forks": 2,
+      "issues": 1,
       "lastCommit": "2026-08-26T10:24:24Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "Arczium/ST-NPC-Book": {
+      "name": "NPC-Book",
+      "author": "Arczium",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "Automated per-NPC Lorebook generator and updater for SillyTavern. Scans chat message slices via a 2-stage LLM pipeline to discover new recurring NPCs and update existing character entries in parallel without context bloat or character bleed.",
+      "stars": 5,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T22:25:46Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -758,6 +1032,23 @@
       "forks": 5,
       "issues": 0,
       "lastCommit": "2025-03-08T21:08:54Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "AuridianFS/Runebook_SillyTavern_extension": {
+      "name": "Runebook",
+      "author": "AuridianFS",
+      "version": "2.6.0",
+      "homepage": null,
+      "description": "SpicyChat-style Rulebooks, as a Silly Tavern Extension",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-26T06:32:08Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -885,6 +1176,21 @@
       ],
       "inCatalog": false
     },
+    "BF16-AI/bf16-sillytavern-extension": {
+      "name": "bf16.ai — 1M Context Uncensored LLM Preset",
+      "author": "BF16 Team",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "Official SillyTavern extension for bf16.ai — one-click 1M-context uncensored model presets with strict zero data retention",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-22T16:16:54Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [],
+      "inCatalog": false
+    },
     "BHLuotianyi/Oh-My-Tavern-Providers": {
       "name": "OMTP Model Hub",
       "author": "BHLuotianyi",
@@ -964,6 +1270,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-03-19T11:31:00Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "Bekajoiy/st-visual-lorebook": {
+      "name": "Visual Lorebook / Codex",
+      "author": "Bekajoiy",
+      "version": "1.11.0",
+      "homepage": null,
+      "description": "A card-based lorebook editor and organizer for SillyTavern World Info.",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T18:16:10Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -1225,13 +1548,13 @@
     "CJ67I/momo-phone": {
       "name": "Momo Phone",
       "author": "momo",
-      "version": "1.5.6",
+      "version": "1.6.0",
       "homepage": null,
       "description": "Momo Phone - SillyTavern virtual phone extension with AtlasCloud Seedream",
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-09-29T13:43:45Z",
+      "lastCommit": "2026-11-30T20:49:09Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -1307,13 +1630,30 @@
       ],
       "inCatalog": false
     },
+    "Camvanaa/SillyTavern-AppleGlassStyles": {
+      "name": "Apple Glass 2",
+      "author": "server-agent",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "Apple Glass 2 installable extension and matching theme for SillyTavern and TauriTavern",
+      "stars": 4,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-26T04:41:14Z",
+      "archived": false,
+      "kind": "unspecified",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "CarlosNahuelcoy/SillyTavern-Player2": {
       "name": "Player2",
       "author": "CarlosNahuelcoy",
       "version": "1.0.0",
       "homepage": null,
       "description": "SillyTavern extension that connects to the Player2 AI API. Supports local app auto-auth and web OAuth login.",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "issues": 1,
       "lastCommit": "2026-06-02T18:59:21Z",
@@ -1334,6 +1674,40 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-02-09T17:49:54Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "CasualAutopsy/STLibs-Parse-and-Assert": {
+      "name": "Parse and Assert Library",
+      "author": "EquinoxPsychosis",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "SillyTavern extension library for parsing and assertions.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-17T20:24:21Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "CasualAutopsy/STLibs-Unstable-Context": {
+      "name": "Unstable ST Context",
+      "author": "EquinoxPsychosis",
+      "version": "1.1.1",
+      "homepage": null,
+      "description": "A QoL library for extension developers that exposed more of SillyTavern's exports to the globalThis object.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-23T17:04:36Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -1537,6 +1911,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-07-28T02:30:17Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "CountCandy/scene-director-dice": {
+      "name": "Scene Director Dice",
+      "author": "Scene Director Dice",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "Silly Tavern extension for making dice far more impactful",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-10T04:37:18Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -1748,6 +2139,40 @@
       ],
       "inCatalog": false
     },
+    "Daleah666/SillyTavern-Card-Creator": {
+      "name": "Card creator (Duet Stage tab)",
+      "author": "Companion Project",
+      "version": "0.3.4",
+      "homepage": null,
+      "description": "SillyTavern extension: Card creator (Duet Stage tab). Install via Extensions → Install extension.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-13T21:26:51Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "Daleah666/SillyTavern-Duet-Stage": {
+      "name": "Duet Stage",
+      "author": "Companion Project",
+      "version": "0.5.0",
+      "homepage": null,
+      "description": "SillyTavern extension: Duet Stage (moveable chat column + side panel). Install via Extensions → Install extension.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-17T11:41:44Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "DangerDaza/Dooms-Enhancement-Suite": {
       "name": "Doom's Enhancement Suite",
       "author": "Doom",
@@ -1831,6 +2256,23 @@
       ],
       "inCatalog": false
     },
+    "Desearch-ai/SillyTavern-Desearch": {
+      "name": "Desearch",
+      "author": "Desearch",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "Desearch web search extension for SillyTavern",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-17T10:16:34Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "Dirky14/sillytavern-text-hider": {
       "name": "Hidden text",
       "author": "Dirky",
@@ -1879,6 +2321,23 @@
       "kind": "extension",
       "langs": [
         "en"
+      ],
+      "inCatalog": false
+    },
+    "DoubleOpenFreezer/requesty-tavern": {
+      "name": "Requesty Connector",
+      "author": "DoubleOpenFreezer",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "SillyTavern extension: use the Requesty LLM router like OpenRouter (model browser, prices, reasoning & caching options)",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-14T18:00:28Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
       ],
       "inCatalog": false
     },
@@ -2193,13 +2652,13 @@
     "Etsuya233/st-image-hub": {
       "name": "Image Hub",
       "author": "Etsuya",
-      "version": "1.4.2",
+      "version": "1.5.1",
       "homepage": null,
       "description": "SillyTavern native extension: generate images from <pic prompt> tags with per-character reference images, chat floor selection, and a generated image gallery.",
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-11-21T09:50:35Z",
+      "lastCommit": "2026-12-01T16:01:59Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -2234,6 +2693,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-11-30T10:18:28Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "Etsuya233/ste-voice": {
+      "name": "STE Voice",
+      "author": "Etsuya",
+      "version": "0.1.4",
+      "homepage": null,
+      "description": "SillyTavern extension for per-line dialogue playback with ElevenLabs.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-09T04:00:01Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -2326,6 +2802,23 @@
       ],
       "inCatalog": false
     },
+    "FlamingDoritos/SillyTavern-PKMN-Adventure-Notebook": {
+      "name": "PKMN Adventure Notebook",
+      "author": "Loic Poulin (built with Claude)",
+      "version": "1.6.0",
+      "homepage": null,
+      "description": "A SillyTavern extension that tracks your progress on a GBA pokemon rom. Very work in progress.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-26T19:10:41Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "ForgottenGlory/ST-SuperObjective": {
       "name": "SuperObjective",
       "author": "ForgottenGlory",
@@ -2377,6 +2870,23 @@
       ],
       "inCatalog": false
     },
+    "GDOG0622/kacha": {
+      "name": "咔嚓",
+      "author": "GDOG0622",
+      "version": "0.3.9",
+      "homepage": null,
+      "description": "SillyTavern image generation extension",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-26T01:46:38Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "Galfurian/st-variable-editor": {
       "name": "Variable Editor",
       "author": "Galfurian",
@@ -2421,6 +2931,23 @@
       "forks": 2,
       "issues": 0,
       "lastCommit": "2026-07-14T16:07:14Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "GetBeholder/SillyTavern-CharacterVisuals": {
+      "name": "Character Visuals",
+      "author": "Archkr",
+      "version": "3.7.0",
+      "homepage": null,
+      "description": "An extension that enhances the Character Expressions extension in SillyTavern by automatically switching the active costume being used in realtime.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-01-16T00:27:26Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -2749,6 +3276,23 @@
       ],
       "inCatalog": false
     },
+    "Hhhayato621/MOI-layout": {
+      "name": "MOI",
+      "author": "Bella",
+      "version": "1.5.2",
+      "homepage": null,
+      "description": "MIO layout extension for SillyTavern / TauriTavern",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-11T19:20:47Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "Hibanan/disable-global-lore": {
       "name": "Disable Global Lore",
       "author": "Hibanan",
@@ -2825,6 +3369,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-10-17T04:16:48Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "HowToChooseName/sillytavern-turn-nav": {
+      "name": "对话跳转栏 / Turn Navigator",
+      "author": "石井",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "Turn navigation rail for SillyTavern: list every user turn of the current chat on the left edge, click to jump, scroll to highlight.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-13T04:37:28Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -2976,7 +3537,7 @@
       "homepage": null,
       "description": "SillyTavern extension - Automatically strips leftover chain-of-thought blocks from AI messages",
       "stars": 3,
-      "forks": 0,
+      "forks": 1,
       "issues": 0,
       "lastCommit": "2026-04-21T02:07:10Z",
       "archived": false,
@@ -3051,6 +3612,57 @@
       "kind": "extension",
       "langs": [
         "ru"
+      ],
+      "inCatalog": false
+    },
+    "Ilya626/Extension-WorldAtlas": {
+      "name": "World Atlas",
+      "author": "World Atlas contributors",
+      "version": "0.4.10",
+      "homepage": null,
+      "description": "Mobile world atlas for SillyTavern: 30 cards, manual routes, optional WorldMemory L0 timeline and calendar.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-11T05:49:46Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "Immortalization98/Di-SillyTavern-AITTSFilter": {
+      "name": "AI TTS Filter",
+      "author": "Immortalization98",
+      "version": "1.1.3",
+      "homepage": null,
+      "description": "SillyTavern extension: removes thinking, calculation and status blocks from a message with rules and a configurable model before the built-in TTS reads it. Never changes the chat.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-16T15:30:09Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "Immortalization98/Di-SillyTavern-BackgroundMessageLive": {
+      "name": "Background Message Live",
+      "author": "Immortalization98",
+      "version": "1.2.0",
+      "homepage": null,
+      "description": "SillyTavern server plugin + extension: replies keep generating when your phone sleeps, recover them later, and get content-free push notifications. No reverse proxy needed.",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-23T18:09:48Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
       ],
       "inCatalog": false
     },
@@ -3426,6 +4038,23 @@
       ],
       "inCatalog": false
     },
+    "Kaps-cooper/sillytavern-opencode-go-argon": {
+      "name": "OpenCode Go · Gemini 4 Argon",
+      "author": "Local",
+      "version": "1.2.0",
+      "homepage": null,
+      "description": "SillyTavern extension for OpenCode Go Gemini 4 Argon",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-19T16:40:22Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "KarasjokMing/tauritavern-if-enhancer": {
       "name": "互动小说增强系统 (IF Enhancer)",
       "author": "KarasjokMing",
@@ -3475,6 +4104,23 @@
       "kind": "extension",
       "langs": [
         "zh"
+      ],
+      "inCatalog": false
+    },
+    "Keroborus/Sillytavern-Extension-Order": {
+      "name": "Extension Order",
+      "author": "Personal",
+      "version": "1.0.2",
+      "homepage": null,
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T16:04:09Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
       ],
       "inCatalog": false
     },
@@ -3561,6 +4207,40 @@
       ],
       "inCatalog": false
     },
+    "Kittyspit04/ModernNotify": {
+      "name": "Modern Notify",
+      "author": "Kittyspit04",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "A modern notification extension for Android on SillyTavern",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-14T15:32:45Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "KojiPan/SillyTavern-Spark-Planner": {
+      "name": "火花规划器",
+      "author": "Spark Planner contributors",
+      "version": "0.8.0",
+      "homepage": null,
+      "description": "SillyTavern 双阶段剧情规划插件：通过 Planner 动态选择 Reasoning Skill 与创作火花，增强 AI 角色互动与叙事表现。",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T05:19:49Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "Krakenos/Grimoire-ST-Extension": {
       "name": "Grimoire",
       "author": "Krakenos",
@@ -3640,6 +4320,23 @@
       "archived": false,
       "kind": "extension",
       "langs": [],
+      "inCatalog": false
+    },
+    "LROsocha-design/SillyTavern-FairDice": {
+      "name": "Fair Dice",
+      "author": "The Fair Dice authors",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "Fair Dice for SillyTavern: dice an AI game master can't cheat with. Stakes declared before the roll; swipes and regenerates can't re-roll.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-21T16:56:15Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
       "inCatalog": false
     },
     "Lab-Fox/sillytavern-charx-extension": {
@@ -4059,6 +4756,23 @@
       ],
       "inCatalog": false
     },
+    "Lianye-Scythe/sillytavern-gemini-agent-platform": {
+      "name": "Gemini Agent Platform",
+      "author": "Lianye-Scythe",
+      "version": "1.0.6",
+      "homepage": null,
+      "description": "Google Cloud API key authentication for Gemini Enterprise Agent Platform in SillyTavern.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-18T15:36:00Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "Lightleaves/st-zuowangtang": {
       "name": "坐忘堂",
       "author": "QwenWork × 梦鲸思客生态",
@@ -4151,6 +4865,23 @@
       "archived": false,
       "kind": "extension",
       "langs": [],
+      "inCatalog": false
+    },
+    "Link2theWorld/phonecall-mint": {
+      "name": "Phone Call 电话",
+      "author": "phonecall-mint contributors",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "Phone / FaceTime-style call UI for AI roleplay (SillyTavern extension + embeddable web component). Slide to answer, full-screen character, voice, captions. MIT.",
+      "stars": 4,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-23T13:32:09Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
       "inCatalog": false
     },
     "LithiumWaves/Echoes-of-the-City": {
@@ -4291,7 +5022,7 @@
       "version": "5.5.4",
       "homepage": null,
       "description": "Sillytavern memory plug-in",
-      "stars": 192,
+      "stars": 193,
       "forks": 38,
       "issues": 14,
       "lastCommit": "2026-11-23T00:04:17Z",
@@ -4558,6 +5289,23 @@
       ],
       "inCatalog": false
     },
+    "MLPChag/SillyTavern-OpenRouter-ServiceTier": {
+      "name": "OpenRouter Service Tier",
+      "author": "PoneChag",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "SillyTavern extension: use OpenRouter Flex / Priority / Ultrafast service tiers when the model offers them",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T01:39:01Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "MMKAVERAPPA/SillyTavern-CharCardStudio": {
       "name": "Character Card Studio",
       "author": "DeathGamerSolo",
@@ -4590,6 +5338,21 @@
       "langs": [
         "zh"
       ],
+      "inCatalog": false
+    },
+    "Macchacake/vn-lite": {
+      "name": "文游Lite (VN-Lite)",
+      "author": "ASUS + GLM",
+      "version": "0.9.2",
+      "homepage": null,
+      "description": "SillyTavern lightweight visual novel extension",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-25T13:13:54Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [],
       "inCatalog": false
     },
     "MadbHatter/sillytavern-extension-notebook-llm": {
@@ -5152,10 +5915,10 @@
       "version": "4.12.2",
       "homepage": null,
       "description": "",
-      "stars": 1488,
+      "stars": 1494,
       "forks": 127,
       "issues": 1,
-      "lastCommit": "2026-11-28T06:14:08Z",
+      "lastCommit": "2026-12-01T14:12:11Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -5261,6 +6024,41 @@
       "kind": "extension",
       "langs": [
         "en"
+      ],
+      "inCatalog": false
+    },
+    "Near7707/NAIce-Shot": {
+      "name": "NAIce Shot",
+      "author": "NAIce Shot contributors",
+      "version": "0.1.175",
+      "homepage": null,
+      "description": "An unofficial SillyTavern extension for generating NovelAI images from chat scenes or your own scene descriptions, with character profiles, outfit presets, and image history. Requires the NAIce-Shot-Server plugin. Not affiliated with NovelAI or SillyTavern.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T18:40:26Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "Near7707/Tokenhound": {
+      "name": "Tokenhound",
+      "author": "Near7707",
+      "version": "0.5.33",
+      "homepage": null,
+      "description": "SillyTavern extension that breaks down each prompt by token: preset, card, persona, lorebook, extensions, and chat history. Tracks turn history, cache hits, and side AI calls from other extensions, with CSV export. Comes with a little pixel hound.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T13:21:36Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en",
+        "ko"
       ],
       "inCatalog": false
     },
@@ -5485,6 +6283,23 @@
       ],
       "inCatalog": false
     },
+    "NoahFoya/ST-DrawAssistant": {
+      "name": "ST-DrawAssistant 绘画助手",
+      "author": "NoahFoya",
+      "version": "1.7.0",
+      "homepage": null,
+      "description": "SillyTavern 纯客户端 AI 绘画扩展，支持 ComfyUI/SD-WebUI/NovelAI/OpenAI/Gemini/Grok、局部重绘与编辑工作台、灯箱对比、四通道提示词与轮询、角色服装宏、分片词库及本地图库。/ SillyTavern AI drawing extension: 6 backends, inpainting & edit workbench, lightbox compare, prompt cycling, macros, lexicons & gallery.",
+      "stars": 4,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T18:56:37Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "NovNovikov/SillyTavern-Screenwriter": {
       "name": "Screenwriter",
       "author": "OpenAI Codex",
@@ -5545,7 +6360,7 @@
       "stars": 2,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-11-29T16:23:00Z",
+      "lastCommit": "2026-11-30T17:58:58Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -5792,6 +6607,23 @@
       ],
       "inCatalog": false
     },
+    "Openference/SillyTavern-Openference": {
+      "name": "Openference",
+      "author": "Openference",
+      "version": "0.1.1",
+      "homepage": null,
+      "description": "Openference provider for SillyTavern: adds Openference as a Chat Completion source with a Connect with Openference sign-in button.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-22T23:45:53Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "Ouroboros996/story-outline-studio": {
       "name": "剧情大纲工作台",
       "author": "local",
@@ -5822,6 +6654,23 @@
       "archived": false,
       "kind": "extension",
       "langs": [],
+      "inCatalog": false
+    },
+    "PaucmllS31z1hiver/tavo-sillytavern-voice": {
+      "name": "Tavo Voice Player",
+      "author": "Tavo Voice Player",
+      "version": "0.3.5",
+      "homepage": null,
+      "description": "SillyTavern voice playback extension powered by Tavo",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T13:54:16Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
       "inCatalog": false
     },
     "PavOrlov/SillyTavern-Interactive-Map": {
@@ -6021,6 +6870,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-06-10T14:46:21Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "Phova/SillyTavern-Laplace-1999-Terminal": {
+      "name": "Laplace Scientific Computing Terminal (1999)",
+      "author": "Phova",
+      "version": "2.1.0",
+      "homepage": null,
+      "description": "1970s Reverse: 1999 Laplace Scientific Computing Center CRT Terminal & Heavy Console UI Extension for SillyTavern - offline WOFF2 fonts, 2:1 TUI, mechanical slide switches, zero-intrusion Horae dock.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T18:05:58Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -6425,7 +7291,7 @@
       "version": "3.1.1",
       "homepage": null,
       "description": "A modern, minimalist, and elegant theme for SillyTavern. Inspired by moonlit nights and gentle echoes of serenity.",
-      "stars": 455,
+      "stars": 456,
       "forks": 34,
       "issues": 7,
       "lastCommit": "2026-09-15T16:41:11Z",
@@ -6541,7 +7407,7 @@
       "version": "1.5.6",
       "homepage": null,
       "description": "Deep Swipe: A Sillytavern Extension for Swiping deep in context",
-      "stars": 10,
+      "stars": 11,
       "forks": 2,
       "issues": 2,
       "lastCommit": "2026-11-07T13:25:24Z",
@@ -6569,6 +7435,23 @@
       ],
       "inCatalog": false
     },
+    "S0290/MHA-Story-Router": {
+      "name": "MHA - Helper Bot Extension",
+      "author": "S0290",
+      "version": "1.15.0",
+      "homepage": null,
+      "description": "SillyTavern extension that picks the right scene entries from the MHA Living World story lorebook",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T21:33:12Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "SAOCSB/SillyTavern-BackgroundGen": {
       "name": "后台生成 / Background Generation",
       "author": "SAOCSB",
@@ -6576,9 +7459,26 @@
       "homepage": null,
       "description": "SillyTavern 后台生成：关闭网页、锁屏、断网后回复继续生成，回来自动补上 | Keep SillyTavern generations running after you close the tab",
       "stars": 0,
-      "forks": 2,
-      "issues": 2,
+      "forks": 4,
+      "issues": 3,
       "lastCommit": "2026-11-08T09:28:50Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "SAWA-25/sillytavern-header-shield": {
+      "name": "Header Shield / 头部护盾",
+      "author": "sawa",
+      "version": "1.1.3",
+      "homepage": null,
+      "description": "Header Shield — SillyTavern extension for per-request random header, model mismatch detection, and fiction identity anchor.",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-14T20:28:06Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -6654,6 +7554,23 @@
       ],
       "inCatalog": false
     },
+    "Sagecheni/sillytavern-save-manager": {
+      "name": "全局存档与分支管理器 (Save & Branch Manager)",
+      "author": "sagechen",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "SillyTavern global save and story branch tree manager extension",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-24T05:12:04Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "Saintshroomie/Phrasing": {
       "name": "Phrasing!",
       "author": "Chris Phifer",
@@ -6723,6 +7640,23 @@
       "inCatalog": false,
       "gone": true
     },
+    "Samueras/BotBooru-Import": {
+      "name": "BotBooru Import",
+      "author": "Samueras",
+      "version": "1.3.1",
+      "homepage": null,
+      "description": "SillyTavern extension for BotBooru character imports and BotBooru, Chub and RisuRealm images.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-15T15:56:34Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "Samueras/GuidedGenerations-Extension": {
       "name": "Guided Generations Extension",
       "author": "Samueras",
@@ -6730,7 +7664,7 @@
       "homepage": null,
       "description": "",
       "stars": 238,
-      "forks": 32,
+      "forks": 33,
       "issues": 15,
       "lastCommit": "2026-07-21T18:04:43Z",
       "archived": false,
@@ -6754,6 +7688,72 @@
       "kind": "extension",
       "langs": [
         "en"
+      ],
+      "inCatalog": false
+    },
+    "SandriaUstala/MegaInfo-ST": {
+      "name": "MegaInfo",
+      "author": "Sandria Ustala",
+      "version": "0.3.4",
+      "homepage": null,
+      "description": "Инфоблоки для SillyTavern: состояние персонажей, отношения, сюжет и важные вещи",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-22T00:56:03Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "Sayuniverse/DuckMemory": {
+      "name": "DuckMemory",
+      "author": "DuckMemory Team",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "SillyTavern Cross-Lingual Long-Term Memory & Community Extension",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-28T14:00:43Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [],
+      "inCatalog": false
+    },
+    "Scallionwhite/st-card-live-sync": {
+      "name": "角色卡遠端即時更新器 (Card Live Sync)",
+      "author": "TavernWeave",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "SillyTavern extension to live-sync character cards and embedded worldbooks from public or private GitHub repos",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-29T14:21:11Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "Seito2006/bot-console": {
+      "name": "Seito's bot Console",
+      "author": "Seito",
+      "version": "2.1.7",
+      "homepage": null,
+      "description": "SillyTavern UI extension for character status, chat features, and themes.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T15:30:48Z",
+      "archived": false,
+      "kind": "unspecified",
+      "langs": [
+        "th"
       ],
       "inCatalog": false
     },
@@ -6798,7 +7798,7 @@
       "version": "1.15.1",
       "homepage": null,
       "description": "SillyTavern 记忆增强插件 / Memory enhancement extension for SillyTavern",
-      "stars": 211,
+      "stars": 212,
       "forks": 28,
       "issues": 10,
       "lastCommit": "2026-06-07T01:02:05Z",
@@ -6836,6 +7836,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-03-11T21:29:50Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "Setofnosets/NeoTerra-Framework": {
+      "name": "Neo Terra Framework",
+      "author": "Setofnosets",
+      "version": "1.3.0",
+      "homepage": null,
+      "description": "SillyTavern extension for the Neo Terra universe",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-20T03:26:23Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -7279,7 +8296,7 @@
       "homepage": null,
       "description": "Adds Mermaid diagrams & flowcharts rendering to SillyTavern chats.",
       "stars": 35,
-      "forks": 7,
+      "forks": 8,
       "issues": 0,
       "lastCommit": "2026-03-03T15:36:46Z",
       "archived": false,
@@ -7352,6 +8369,23 @@
         "en"
       ],
       "inCatalog": true
+    },
+    "SillyTavern/Extension-ProviderExample": {
+      "name": "Example provider (OpenAI)",
+      "author": "SillyTavern",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "Example extension on how to build custom API provider connections into SillyTavern",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-15T17:06:20Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
     },
     "SillyTavern/Extension-QuickContextSize": {
       "name": "Quick Context Size",
@@ -7829,7 +8863,7 @@
       "version": "7.2.4",
       "homepage": null,
       "description": "A powerful SillyTavern extension for discovering, organizing, and managing your character library with a modern glassmorphic interface.",
-      "stars": 176,
+      "stars": 178,
       "forks": 39,
       "issues": 19,
       "lastCommit": "2026-11-20T14:43:59Z",
@@ -7882,6 +8916,23 @@
       "forks": 1,
       "issues": 0,
       "lastCommit": "2026-08-27T07:40:46Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "SkyWandererM/SillyTavern-STRPG": {
+      "name": "STRPG — JRPG Framework",
+      "author": "STRPG",
+      "version": "1.8.3",
+      "homepage": null,
+      "description": "STRPG - SillyTavern RPG framework: world/map/combat/quest engine, Studio content pipeline, React control center, six character cards",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-23T23:16:33Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -7958,6 +9009,23 @@
       ],
       "inCatalog": false
     },
+    "Spanky-Harrison/st-split-history": {
+      "name": "Split History",
+      "author": "Spanky-Harrison",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "SillyTavern extension: split chat history into two movable parts",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-15T23:51:42Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "SpicyMarinara/SillyTavern-EchoChamber": {
       "name": "EchoChamber",
       "author": "Antigravity",
@@ -8019,7 +9087,7 @@
       "stars": 15,
       "forks": 1,
       "issues": 0,
-      "lastCommit": "2026-11-28T05:28:38Z",
+      "lastCommit": "2026-12-01T12:58:16Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -8112,6 +9180,57 @@
       ],
       "inCatalog": false
     },
+    "Sumo1433/Aishiteru-Theme-ST": {
+      "name": "Aishiteru Theme",
+      "author": "Deadsum (t.me/Deadsum)",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "Dark Re:Zero fan theme for SillyTavern 1.19+. Satella's shadow hands, a Gospel-style reasoning block, a pocket watch swipe counter, custom icons and backgrounds for PC and phone. Installs in one click as an extension.",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-12T10:40:57Z",
+      "archived": false,
+      "kind": "unspecified",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "Sumo1433/SillyTavern-AI-Player": {
+      "name": "AI Player (AI vs AI)",
+      "author": "Deadsum (t.me/Deadsum)",
+      "version": "0.5.3",
+      "homepage": null,
+      "description": "SillyTavern extension: an AI plays your persona ({{user}}). AI vs AI roleplay, bot vs bot, auto-player with a separate model. ИИ против ИИ.",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-10T22:20:36Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "Sumo1433/SillyTavern-Prompt-Library": {
+      "name": "Prompt Library",
+      "author": "SumoNoir (t.me/deadsum)",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "Prompt Library for SillyTavern: keep your reusable roleplay prompts in one place and inject them like Author's Note. Toggle each prompt, set depth, position and role, enable per chat. Works with any preset, API or model.",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-24T17:59:30Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "SunKatz05/Chat-Tracker-ST": {
       "name": "Chat Tracker",
       "author": "Sunrize",
@@ -8173,6 +9292,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-11-03T16:48:13Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "SurgeXW0508/ST-Card-Workbench": {
+      "name": "写卡工作台 (Card Workbench)",
+      "author": "SurgeXW0508",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "Standalone SillyTavern Character Card, Worldbook & MVU Authoring Workbench Extension",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T02:46:47Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -8282,6 +9418,23 @@
       ],
       "inCatalog": false
     },
+    "TaihouKai/SillyTavern-CanonEngine": {
+      "name": "Canon Engine",
+      "author": "Canon Engine contributors",
+      "version": "1.54.1",
+      "homepage": null,
+      "description": "A standalone engine that keeps the canon of an interactive story: it tracks what actually happened, steers the plot toward author-set anchor events, and lets the world react to the player. Host-agnostic, in the browser, no server; runs today as its own Play page and as a SillyTavern extension.",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T02:40:09Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "Tantoofaaz777/ST-Threads": {
       "name": "ST Threads",
       "author": "Tantoofaaz777",
@@ -8374,6 +9527,23 @@
       "forks": 1,
       "issues": 0,
       "lastCommit": "2026-07-15T12:23:54Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "TheUnawsomeGuy/STTT-Serveras-Balance-Tracker": {
+      "name": "Serveras Balance Tracker",
+      "author": "Antigravity",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "serveras token extension into ST/TT",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-12T02:38:27Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -8500,6 +9670,23 @@
       ],
       "inCatalog": false
     },
+    "Tiffany-Warner/TravelingTavern-Extension": {
+      "name": "TravelingTavern",
+      "author": "Tiffany Warner",
+      "version": "0.2.0",
+      "homepage": null,
+      "description": "Stops SillyTavern pages from saving stale copies over newer data. Desktop companion to the TravelingTavern Android app.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-29T01:58:09Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "TingTung93/sillytavern-extension": {
       "name": "Local TTS Server Provider",
       "author": "TTS Server",
@@ -8544,6 +9731,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-10-16T13:48:36Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "Troye13122/sillytavern-endpoint-manager": {
+      "name": "端点收藏夹",
+      "author": "Troye",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "SillyTavern 多 URL / 多 Key 端点收藏夹扩展 | Multi-endpoint & multi-key manager for Custom (OpenAI-compatible) endpoints",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-20T06:04:21Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -8617,7 +9821,8 @@
       "langs": [
         "zh"
       ],
-      "inCatalog": false
+      "inCatalog": false,
+      "gone": true
     },
     "VVVVVILK/V.Canvas-ST": {
       "name": "V.Canvas",
@@ -8634,7 +9839,8 @@
       "langs": [
         "zh"
       ],
-      "inCatalog": false
+      "inCatalog": false,
+      "gone": true
     },
     "VanillaMilk00/sillytavern-device-settings-sync": {
       "name": "跨裝置設定同步",
@@ -8692,7 +9898,7 @@
       "homepage": null,
       "description": "A SillyTavern extension that tracks and visualizes token usage for your chats.",
       "stars": 15,
-      "forks": 8,
+      "forks": 9,
       "issues": 0,
       "lastCommit": "2026-08-30T06:02:15Z",
       "archived": false,
@@ -9036,6 +10242,23 @@
       ],
       "inCatalog": false
     },
+    "XiaoBai20001212/persona-tags": {
+      "name": "Persona Tags",
+      "author": "XiaoBai20001212, haodayizhiyu404",
+      "version": "2.1.0",
+      "homepage": null,
+      "description": "SillyTavern extension for persona tags, filtering, batch actions & drag sorting (17 languages) | SillyTavern 人设标签管理增强插件",
+      "stars": 4,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T13:47:09Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "YIWANG-sketch/SillyTavern-Fix-Setvar-Macro": {
       "name": "Fix Setvar Macro",
       "author": "Custom Extension",
@@ -9246,7 +10469,7 @@
       "version": "0.6.0",
       "homepage": null,
       "description": "A SillyTavern extension that applies a proper full-screen mobile layout and auto-hiding top bar to maximise usable chat area on phones.",
-      "stars": 18,
+      "stars": 19,
       "forks": 0,
       "issues": 1,
       "lastCommit": "2026-07-02T04:18:45Z",
@@ -9284,6 +10507,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-08-10T01:36:23Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "Zendup0418/ZenKookDirector": {
+      "name": "剧情导演 v0.8.0",
+      "author": "ZenKook Project",
+      "version": "0.8.0",
+      "homepage": null,
+      "description": "Mobile-first story director extension for SillyTavern",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-29T21:55:04Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -9490,6 +10730,40 @@
       "langs": [],
       "inCatalog": false
     },
+    "abliteratedllm/SillyTavern-AbliteratedLLM": {
+      "name": "AbliteratedLLM",
+      "author": "AbliteratedLLM",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "SillyTavern extension: connect Chat Completion to AbliteratedLLM in one click, keeping your previous endpoint and key as a profile.",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-14T08:48:02Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "abobenus/Impersonate-Model-Switcher": {
+      "name": "Impersonate Model Switcher",
+      "author": "Community",
+      "version": "0.6.4",
+      "homepage": null,
+      "description": "A third-party extension for SillyTavern for custom imersonate",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T19:10:26Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
     "aceeenvw/ace-character-grid": {
       "name": "⊹ ACE CHARACTER GRID ⊹",
       "author": "aceenvw",
@@ -9627,6 +10901,22 @@
       ],
       "inCatalog": false
     },
+    "aceeenvw/codemirrorpro": {
+      "name": "⊹ CODE MIRROR PRO ⊹",
+      "author": "aceenvw",
+      "version": "2.4.0",
+      "homepage": null,
+      "description": "A mobile-friendly CodeMirror editor for SillyTavern — syntax highlighting, 7 themes, search & replace, macro completion, Markdown tools, optional code/prose profiles, and on-demand token counts.",
+      "stars": 5,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-20T10:09:06Z",
+      "archived": false,
+      "kind": "unspecified",
+      "langs": [],
+      "forkOf": "SillyTavern/Extension-CodeMirror",
+      "inCatalog": false
+    },
     "aceeenvw/export-my-heart": {
       "name": "⊹ EXPORT MY HEART ⊹",
       "author": "aceenvw",
@@ -9674,6 +10964,23 @@
       "lastCommit": "2026-11-15T20:09:49Z",
       "archived": false,
       "kind": "unspecified",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "aceeenvw/pocket-tweaks": {
+      "name": "⊹ POCKET TWEAKS ⊹",
+      "author": "aceenvw",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "Quality-of-life tweaks for SillyTavern on desktop and mobile: a floating chat dock, quick message actions, a starting greeting picker, and prompt duplication.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-20T10:05:56Z",
+      "archived": false,
+      "kind": "extension",
       "langs": [
         "en"
       ],
@@ -9799,13 +11106,30 @@
       ],
       "inCatalog": false
     },
+    "adventists-ai/sophon-sillytavern": {
+      "name": "Sophon Voice Call",
+      "author": "Adventists AI",
+      "version": "0.1.1",
+      "homepage": null,
+      "description": "SillyTavern extension: full-duplex voice calls with your character, powered by Sophon-Realtime (self-hosted or Adventists API)",
+      "stars": 9,
+      "forks": 2,
+      "issues": 0,
+      "lastCommit": "2026-11-19T04:59:14Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "aeoness/swipe-sculpt": {
       "name": "Swipe Sculpt",
       "author": "aeoness",
       "version": "0.2.2",
       "homepage": null,
       "description": "Visual workflow extension for SillyTavern to view, clip, and merge message swipes.",
-      "stars": 5,
+      "stars": 6,
       "forks": 1,
       "issues": 1,
       "lastCommit": "2026-08-28T09:08:13Z",
@@ -9924,7 +11248,7 @@
       "version": "9.5.0",
       "homepage": null,
       "description": "Saves SillyTavern chat memories to lorebooks",
-      "stars": 335,
+      "stars": 336,
       "forks": 57,
       "issues": 1,
       "lastCommit": "2026-11-25T19:41:26Z",
@@ -9958,7 +11282,7 @@
       "version": "1.7.0",
       "homepage": null,
       "description": "See which WorldInfo entries were active in the last generated message.",
-      "stars": 39,
+      "stars": 40,
       "forks": 9,
       "issues": 0,
       "lastCommit": "2026-10-23T15:17:08Z",
@@ -10019,6 +11343,23 @@
       "kind": "extension",
       "langs": [
         "en"
+      ],
+      "inCatalog": false
+    },
+    "alensstream-dotcom/st-xinghui": {
+      "name": "星绘",
+      "author": "alensstream-dotcom",
+      "version": "0.3.34",
+      "homepage": null,
+      "description": "SillyTavern image generation extension",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T05:59:26Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
       ],
       "inCatalog": false
     },
@@ -10219,6 +11560,23 @@
       "kind": "extension",
       "langs": [
         "en"
+      ],
+      "inCatalog": false
+    },
+    "ariespo/night-signal": {
+      "name": "夜间电台 · Night Signal",
+      "author": "Night Signal",
+      "version": "1.10.6",
+      "homepage": null,
+      "description": "夜间电台 · Mixtape-inspired UI extension for SillyTavern",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-28T14:48:27Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
       ],
       "inCatalog": false
     },
@@ -10458,7 +11816,7 @@
       "version": "2.3.0",
       "homepage": null,
       "description": "SillyTavern extension with intelligent dialogue color extraction and quality filtering",
-      "stars": 17,
+      "stars": 18,
       "forks": 3,
       "issues": 2,
       "lastCommit": "2026-01-02T14:02:24Z",
@@ -10507,7 +11865,7 @@
       "version": "1.2.0",
       "homepage": null,
       "description": "对酒馆的部分功能优化",
-      "stars": 123,
+      "stars": 124,
       "forks": 22,
       "issues": 2,
       "lastCommit": "2026-11-13T06:18:49Z",
@@ -11091,6 +12449,23 @@
       ],
       "inCatalog": false
     },
+    "brabro1/SillyTavern-PocketTavern": {
+      "name": "Pocket Tavern",
+      "author": "brabro1",
+      "version": "3.2.3",
+      "homepage": null,
+      "description": "Pocket Tavern: a fast, calm, native-feeling interface for SillyTavern on phones and desktop. Bottom tabs, full-screen pages and sheets on phones; a side rail with pages beside the chat on computers. Turns off cleanly.",
+      "stars": 23,
+      "forks": 4,
+      "issues": 3,
+      "lastCommit": "2026-12-01T13:26:27Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "broken665/SideCharGen": {
       "name": "Side-Character Generator",
       "author": "broken665",
@@ -11139,6 +12514,23 @@
       "kind": "extension",
       "langs": [
         "zh"
+      ],
+      "inCatalog": false
+    },
+    "buvtyshkin/fate-dice": {
+      "name": "Fate Dice",
+      "author": "Ivan + Claude",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "SillyTavern extension: an honest outside dice roll the player arms for one turn",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-06T03:30:51Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
       ],
       "inCatalog": false
     },
@@ -11461,6 +12853,40 @@
       ],
       "inCatalog": false
     },
+    "cjhkcjgk3-sys/sillydroid-screen-awake": {
+      "name": "酒馆屏幕常亮",
+      "author": "cjhkcjgk3-sys",
+      "version": "1.4.1",
+      "homepage": null,
+      "description": "SillyTavern screen wake lock extension for SillyDroid",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-28T09:19:57Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "cjhkcjgk3-sys/st-role-card-batch": {
+      "name": "角色卡批量生成器",
+      "author": "cjhkcjgk3-sys",
+      "version": "2.4.1",
+      "homepage": null,
+      "description": "SillyTavern 扩展：角色卡批量生成。名单批量写卡、已完成名录去重、图片库匹配。分叉自 CyrilPeng/Novel-Auto-Generator（MIT）。",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-29T09:56:40Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "claudenoshujin/claude-web": {
       "name": "Claude Web 2.0",
       "author": "lulu",
@@ -11488,6 +12914,23 @@
       "forks": 10,
       "issues": 4,
       "lastCommit": "2026-09-03T16:10:56Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "closuretxt/st-deslopper": {
+      "name": "ST Deslopper",
+      "author": "closuretxt",
+      "version": "1.0",
+      "homepage": null,
+      "description": "ST Extension for removing standard \"slopped\" prose from live responses and chat history.",
+      "stars": 10,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-13T08:47:52Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -11752,6 +13195,23 @@
       ],
       "inCatalog": false
     },
+    "crowtf/crowllm-sillytavern-provider": {
+      "name": "CrowLLM provider",
+      "author": "CrowLLM",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "CrowLLM provider extension for SillyTavern",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-21T23:48:04Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "cspiritsong/SB-PICOR": {
       "name": "SB-PICOR: Preset & Card Doctor",
       "author": "cspiritsong",
@@ -11871,6 +13331,23 @@
       ],
       "inCatalog": false
     },
+    "dangdongrui-cpu/st-jier-hub": {
+      "name": "吉尔总控中心",
+      "author": "ST-JierHub",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "SillyTavern floating-ball control center extension",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-29T05:44:49Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "darcswordlives/autochat": {
       "name": "AutoChat",
       "author": "Your Name",
@@ -11936,6 +13413,23 @@
       "kind": "extension",
       "langs": [
         "zh"
+      ],
+      "inCatalog": false
+    },
+    "deapi-ai/SillyTavern-deAPI": {
+      "name": "deAPI Images",
+      "author": "deAPI",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "SillyTavern extension that generates images with deAPI and posts them to the chat",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-24T11:34:40Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
       ],
       "inCatalog": false
     },
@@ -12008,6 +13502,23 @@
       ],
       "inCatalog": false
     },
+    "dempfi/redpen": {
+      "name": "Redpen",
+      "author": "dempfi",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "SillyTavern extension that deletes slop from model replies. A small classifier runs in your browser; it only cuts and never rewrites.",
+      "stars": 6,
+      "forks": 1,
+      "issues": 0,
+      "lastCommit": "2026-11-28T01:12:50Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "derryanna/sable-echo": {
       "name": "Sable Echo",
       "author": "derryanna",
@@ -12028,13 +13539,13 @@
     "derryanna/sable-trackers": {
       "name": "Sable Trackers",
       "author": "derryanna",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "homepage": null,
       "description": "SillyTavern extension: scene-state trackers written by a cheap side model, with a side drawer and per-section prompt injection",
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-11-16T12:06:38Z",
+      "lastCommit": "2026-12-01T20:38:58Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -12165,7 +13676,7 @@
       "version": "2.0.0",
       "homepage": null,
       "description": "Global, preset-agnostic SillyTavern extension that repairs GFX markers and details/summary panels before regex processing.",
-      "stars": 10,
+      "stars": 11,
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-09-02T09:34:28Z",
@@ -12291,6 +13802,23 @@
       "archived": false,
       "kind": "extension",
       "langs": [],
+      "inCatalog": false
+    },
+    "dombach/kobold-model-switcher": {
+      "name": "Kobold Model Switcher",
+      "author": "Daniel",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "SillyTavern extension to switch KoboldCpp models without restart",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-10T07:21:27Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
       "inCatalog": false
     },
     "dontt6626/SillyTavern-Coyote3-v2": {
@@ -12531,6 +14059,40 @@
       ],
       "inCatalog": false
     },
+    "echo-yu2007/tool-call-transport": {
+      "name": "Tool Call Transport",
+      "author": "Local extraction from user-provided preset",
+      "version": "1.2.0",
+      "homepage": null,
+      "description": "Standalone SillyTavern tool-call transport extension extracted from a preset, without preset or Tavern Helper dependencies.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-11T01:14:27Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "elana-voss/SillyTavern-Extension-Leitmotif": {
+      "name": "Leitmotif",
+      "author": null,
+      "version": "0.2.3",
+      "homepage": null,
+      "description": "SillyTavern extension that composes a character leitmotif and plays it with sampled General MIDI instruments",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-15T09:33:58Z",
+      "archived": false,
+      "kind": "unspecified",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "elana-voss/SillyTavern-Extension-NPCNames": {
       "name": "NPC Name Suggester",
       "author": "Elana Voss",
@@ -12541,6 +14103,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-11-21T11:37:00Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "elana-voss/SillyTavern-Extension-VibeVoice": {
+      "name": "VibeVoice TTS",
+      "author": "elana-voss",
+      "version": "0.1.1",
+      "homepage": null,
+      "description": "VibeVoice voices in SillyTavern's TTS: a provider for the local SillyTavern-External-VibeVoice server",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T10:41:19Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -12716,6 +14295,23 @@
       ],
       "inCatalog": false
     },
+    "fawkes23/SillyTavern-Extension-Leitmotif": {
+      "name": "Leitmotif",
+      "author": null,
+      "version": "0.2.3",
+      "homepage": null,
+      "description": "SillyTavern extension that composes a character leitmotif and plays it with sampled General MIDI instruments",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T23:10:12Z",
+      "archived": false,
+      "kind": "unspecified",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "fawn1e/st-icon-adjust-extension": {
       "name": "ST Icon Adjust",
       "author": "fawn",
@@ -12743,6 +14339,40 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-11-06T15:33:11Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "feng46430-cloud/chat-autobackup": {
+      "name": "聊天记录自动备份 (Chat Auto Backup)",
+      "author": "feng46430-cloud",
+      "version": "1.1.4",
+      "homepage": null,
+      "description": "SillyTavern 扩展：按楼层自动备份角色卡聊天记录，分卡分聊天独立计数与目录",
+      "stars": 1,
+      "forks": 1,
+      "issues": 0,
+      "lastCommit": "2026-11-27T13:57:38Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "feng46430-cloud/thinking-regex-shield": {
+      "name": "🛡️ 思维链正则隔离盾 (Thinking Regex Shield)",
+      "author": "feng46430-cloud",
+      "version": "1.0.1",
+      "homepage": null,
+      "description": "SillyTavern native extension: shields <thinking>/<think> inner content from global/preset/character regexes & markdown while preserving CoT beautifiers.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T10:51:10Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -12787,17 +14417,34 @@
     "fly6969321/st-drawgen": {
       "name": "🎨 生图工坊 · DrawGen",
       "author": "fly6969321",
-      "version": "1.8.35",
+      "version": "1.8.37",
       "homepage": null,
       "description": "SillyTavern image-gen extension: prompt extraction + floor injection + Grok/Gemini image APIs",
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-11-30T03:39:43Z",
+      "lastCommit": "2026-12-01T05:02:18Z",
       "archived": false,
       "kind": "extension",
       "langs": [
         "zh"
+      ],
+      "inCatalog": false
+    },
+    "fourgit/avatarsay-sillytavern": {
+      "name": "AvatarSay RPG NPC & Voice Bark",
+      "author": "AvatarSay",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "SillyTavern UI extension: 0-credit deterministic RPG NPC roller, 1-click Character Card V2 import, <3s MP3 voice barks & 1024px portraits via AvatarSay MCP",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-15T13:46:30Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
       ],
       "inCatalog": false
     },
@@ -12830,6 +14477,23 @@
       "kind": "extension",
       "langs": [
         "en"
+      ],
+      "inCatalog": false
+    },
+    "furinamikuvn/audio-st-viethoa": {
+      "name": "ST-iPhonie Việt Hóa",
+      "author": "Tawa",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "Companion Vietnamese UI localization extension for ST-iPhonie on SillyTavern",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-23T04:34:25Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "vi"
       ],
       "inCatalog": false
     },
@@ -12907,7 +14571,7 @@
       "version": "1.7.1",
       "homepage": null,
       "description": "",
-      "stars": 63,
+      "stars": 64,
       "forks": 25,
       "issues": 0,
       "lastCommit": "2026-11-22T08:10:42Z",
@@ -13069,6 +14733,23 @@
       ],
       "inCatalog": false
     },
+    "gqxastg/Extension-NarrativeHelper": {
+      "name": "Narrative Helper",
+      "author": "Arashi_Lei (岚风 雷)",
+      "version": "1.0.2",
+      "homepage": null,
+      "description": "A SillyTavern Extension",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-14T11:56:16Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "gqxastg/st-extension-freeswipe": {
       "name": "Free Swipe",
       "author": "Arashi_Lei (岚风 雷)",
@@ -13172,6 +14853,23 @@
       ],
       "inCatalog": false
     },
+    "hagqueenie/Scene-Anchor": {
+      "name": "Scene Anchor — Active Scene Continuity",
+      "author": "ChatGPT (experimental user-specific prototype)",
+      "version": "0.2.1",
+      "homepage": null,
+      "description": "Custom SillyTavern extension for automatic scene continuity",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-10T00:53:59Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "haide-D/SillyTavern-EchoCore": {
       "name": "SillyTavern-GPT-SoVITS",
       "author": "haide-D",
@@ -13205,6 +14903,23 @@
         "en"
       ],
       "forkOf": "kaldigo/SillyTavern-Tracker",
+      "inCatalog": false
+    },
+    "haterfactory/sillytavern-demonroute": {
+      "name": "DemonRoute",
+      "author": "DemonRoute",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "DemonRoute provider extension for SillyTavern — registers DemonRoute as a named Chat Completion provider (OpenAI-compatible, live model list).",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-15T19:44:27Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
       "inCatalog": false
     },
     "haveagoodday1205-png/st-cache-helper": {
@@ -13360,6 +15075,23 @@
       ],
       "inCatalog": false
     },
+    "htleffew/st-dev-probes": {
+      "name": "Dev Probes",
+      "author": "Dr. H",
+      "version": "0.5.0",
+      "homepage": null,
+      "description": "Measurement probes for SillyTavern and TauriTavern extension development",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-24T04:41:24Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "huangsir1111/reply-rescue": {
       "name": "回复救急插件",
       "author": "Codex",
@@ -13435,6 +15167,57 @@
       "archived": false,
       "kind": "extension",
       "langs": [],
+      "inCatalog": false
+    },
+    "hydravnss/accueil-cartes": {
+      "name": "Accueil Cartes",
+      "author": "hydravnss",
+      "version": "1.0.1",
+      "homepage": null,
+      "description": "SillyTavern extension: character list as story cards (cover, title, excerpt, tags)",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-07T08:58:25Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "fr"
+      ],
+      "inCatalog": false
+    },
+    "hydravnss/apple-font": {
+      "name": "Police Apple",
+      "author": "hydravnss",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "Extension SillyTavern : police Apple (San Francisco) avec texte normal ou gras",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-07T08:29:58Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "fr"
+      ],
+      "inCatalog": false
+    },
+    "hydravnss/avatar-crop": {
+      "name": "Avatar Crop",
+      "author": "hydravnss",
+      "version": "1.0.5",
+      "homepage": null,
+      "description": "Extension SillyTavern : zoomer, dézoomer et recadrer la photo de profil d'un personnage (bot) à l'upload",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-16T09:14:41Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "fr"
+      ],
       "inCatalog": false
     },
     "hydravnss/bubble-animations": {
@@ -14044,6 +15827,40 @@
       ],
       "inCatalog": false
     },
+    "ispacecase/SillyDials": {
+      "name": "Dials",
+      "author": "ispacecase",
+      "version": "0.2.3",
+      "homepage": null,
+      "description": "SillyTavern extension: every option your AI provider supports, use-case presets, and real token counts",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-14T11:35:37Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "ispacecase/Storyloom": {
+      "name": "Storyloom",
+      "author": "Storyloom contributors",
+      "version": "0.24.0",
+      "homepage": null,
+      "description": "A SillyTavern extension for conversational novel planning, writing, and continuity.",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-14T21:29:43Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "ixabata-chengmai/SillyTavern-Live-avatar": {
       "name": "Live Avatar Generator",
       "author": "user",
@@ -14103,6 +15920,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-10-31T15:44:38Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "jackieeeeee00/st-epistemic-graph-rag": {
+      "name": "Epistemic GraphRAG Memory (多角色知情边界与百楼长期记忆)",
+      "author": "Jackieji00",
+      "version": "0.8.0",
+      "homepage": null,
+      "description": "Epistemic GraphRAG long-term memory & multi-NPC knowledge boundary extension for SillyTavern",
+      "stars": 0,
+      "forks": 0,
+      "issues": 1,
+      "lastCommit": "2026-11-29T11:08:35Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -14505,16 +16339,33 @@
       ],
       "inCatalog": false
     },
+    "keycorn23-del/SillyTavern-ChatAvatar": {
+      "name": "Chat Avatar (avatar & tên riêng cho từng chat)",
+      "author": "ky",
+      "version": "1.4.2",
+      "homepage": null,
+      "description": "SillyTavern extension: avatar nhân vật riêng cho từng chat",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T09:49:45Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "vi"
+      ],
+      "inCatalog": false
+    },
     "khangdh0202/SillyTavern-CharacterStats": {
       "name": "Character Stats / Character State",
       "author": "kdturtle",
-      "version": "3.2.3",
+      "version": "3.6.0",
       "homepage": null,
       "description": "Dynamic character sheets for SillyTavern. Your characters remember. Your story keeps score.",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
-      "issues": 0,
-      "lastCommit": "2026-11-15T03:56:51Z",
+      "issues": 2,
+      "lastCommit": "2026-11-28T10:26:12Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -14548,7 +16399,7 @@
       "stars": 1,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-11-03T14:29:25Z",
+      "lastCommit": "2026-11-28T16:01:11Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -14559,13 +16410,13 @@
     "khangdh0202/SillyTavern-Storyline": {
       "name": "Storyline",
       "author": "kdturtle",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "homepage": null,
       "description": "Storyteller chat mode for SillyTavern. You play the main character. The world tells the story.",
       "stars": 6,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-11-03T14:29:24Z",
+      "lastCommit": "2026-11-28T10:26:17Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -14622,6 +16473,57 @@
       ],
       "inCatalog": false
     },
+    "kkang1122716/ST-ExtensionDoctor": {
+      "name": "Extension Doctor",
+      "author": "kkang1122716",
+      "version": "1.4.6",
+      "homepage": null,
+      "description": "SillyTavern extension that finds slow or conflicting extensions (MutationObserver loops), with AI analysis and opt-in hotfixes",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-26T15:43:59Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ko"
+      ],
+      "inCatalog": false
+    },
+    "kkang1122716/SillyTavern-CreditLedger": {
+      "name": "Credit Ledger (크레딧 장부)",
+      "author": "kkang1122716",
+      "version": "1.1.7",
+      "homepage": null,
+      "description": "SillyTavern extension: track remaining API credits and per-request spend (Vertex, DeepSeek, NewAPI proxies)",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-26T12:22:36Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ko"
+      ],
+      "inCatalog": false
+    },
+    "kkang1122716/SillyTavern-MidReroll": {
+      "name": "Mid Reroll (중간 리롤)",
+      "author": "kkang1122716",
+      "version": "1.0.4",
+      "homepage": null,
+      "description": "SillyTavern extension: rewrite the last AI reply from a chosen point with an optional direction or inserted passage",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-25T18:16:20Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ko"
+      ],
+      "inCatalog": false
+    },
     "klutzydrummer/sillytavern-video-support": {
       "name": "Video Support (llama.cpp)",
       "author": "brandon",
@@ -14651,6 +16553,40 @@
       "kind": "extension",
       "langs": [
         "zh"
+      ],
+      "inCatalog": false
+    },
+    "knowhycodata/SillyTavern-LLMTR": {
+      "name": "LLMTR provider",
+      "author": "knowhy",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "SillyTavern extension that adds LLMTR as a named Chat Completion source.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-20T10:31:50Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "knox/SillyTavern-Qwen-TTS": {
+      "name": "Qwen-TTS",
+      "author": "knox",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "Qwen3-TTS provider for SillyTavern: speaking instructions, language, sampling, per-character profiles and optional mood classifier",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-15T13:51:53Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
       ],
       "inCatalog": false
     },
@@ -14841,6 +16777,23 @@
       ],
       "inCatalog": false
     },
+    "latcia/st-drama3-audio": {
+      "name": "Drama 3 Cast",
+      "author": "severian-dev (原版) / Latcia (本地适配)",
+      "version": "0.7.3",
+      "homepage": null,
+      "description": "Drama 3 Cast multi-character TTS extension for SillyTavern 1.18+",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-13T17:57:06Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "latifmuzakki144-beep/kesatria-penghubung-baja-hitam": {
       "name": "⚔️ Kesatria Penghubung Baja Hitam",
       "author": "latifmuzakki144-beep",
@@ -14960,6 +16913,23 @@
       ],
       "inCatalog": true
     },
+    "lepetitprince716-prog/st-tavern-director": {
+      "name": "Tavern Director (ComfyUI Socket)",
+      "author": "kefallrain",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "Zero-build, zero-CORS SillyTavern roleplay director extension paired with ComfyUI-TavernSocket (3-layer drift-free character state, searchable 800+ LoRA routing, and inline director strip).",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-26T18:44:27Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "liikunkun/nai-auto-draw": {
       "name": "NAI Auto Draw",
       "author": "TRAE",
@@ -15014,13 +16984,64 @@
     "lit66731-star/st-serendipity": {
       "name": "Serendipity",
       "author": "cc_test",
-      "version": "2.4.6",
+      "version": "2.14.0",
       "homepage": null,
       "description": "SillyTavern extension: story memory summary + word censor",
       "stars": 1,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-11-12T17:33:26Z",
+      "lastCommit": "2026-12-01T00:01:49Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "liuguangyunxia/swipe-innovator": {
+      "name": "重Roll破局器 (Swipe Innovator)",
+      "author": "liuguangyunxia",
+      "version": "1.0.3",
+      "homepage": null,
+      "description": "SillyTavern extension to summarize rejected swipes and guide fresh rerolls by feedback dimensions",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-29T03:13:12Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "liuguangyunxia/swipe-while-generating": {
+      "name": "Swipe While Generating",
+      "author": "liuguangyunxia",
+      "version": "1.0.2",
+      "homepage": null,
+      "description": "SillyTavern extension to browse previous swipes while generating a new swipe.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-29T03:13:09Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "lliysp/ST-Archive": {
+      "name": "ST-档案馆 (ST-Archive)",
+      "author": "lliysp和deepseek",
+      "version": "1.14.0",
+      "homepage": null,
+      "description": "SillyTavern聊天记录分类归档",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T14:12:23Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -15080,6 +17101,23 @@
       ],
       "inCatalog": false
     },
+    "luoyuewuyi/yiyi-local-illust": {
+      "name": "依依云端无限制生图",
+      "author": "Yiyi Studio",
+      "version": "2.3.0",
+      "homepage": null,
+      "description": "SillyTavern 24h AI Illustration Extension (WAI-Illustrious v17 + Hyper-SDXL + LittleWhiteBox Memory)",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-28T01:22:36Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "luoyukami/tavern-image-bridge": {
       "name": "酒馆生图 · CLIProxyAPI",
       "author": "luoyukami",
@@ -15114,6 +17152,23 @@
       ],
       "inCatalog": false
     },
+    "lvslivnaya-dev/SillyTavern-Kulisy": {
+      "name": "Кулисы",
+      "author": "Слива & Hugh",
+      "version": "0.1.9",
+      "homepage": null,
+      "description": "SillyTavern extension for narrator cards: who witnessed what, who knows whom, directed relationships, scene, wardrobe. Russian UI.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-12T17:48:28Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
     "lzhao013-web/SillyTavern-Context-Export": {
       "name": "上下文导出",
       "author": "lzhao013-web",
@@ -15141,6 +17196,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-10-09T11:34:51Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "maksimilz/krea-imagegen": {
+      "name": "Krea ImageGen (ComfyUI)",
+      "author": "Antigravity & User",
+      "version": "2.0.0",
+      "homepage": null,
+      "description": "1-pass in-context ComfyUI image generation extension for SillyTavern (Krea 2 Turbo, MiniMax H3, Anima, MOSS-Image) with style galleries, variant queue, and 2–4 MP support",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T15:50:21Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -15192,6 +17264,23 @@
       "forks": 1,
       "issues": 0,
       "lastCommit": "2026-11-20T14:20:03Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "marten-mertan/sillytavern-vn-image-panel": {
+      "name": "VN Image Panel",
+      "author": "marten-mertan",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "SillyTavern extension that shows the latest chat image in a fixed side panel, like a visual novel sprite",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T02:26:29Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -15289,7 +17378,7 @@
       "homepage": null,
       "description": "A SillyTavern extension that lets you directly message characters.",
       "stars": 49,
-      "forks": 9,
+      "forks": 10,
       "issues": 1,
       "lastCommit": "2026-04-29T04:36:13Z",
       "archived": false,
@@ -15411,6 +17500,125 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-11-01T15:01:52Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "mercazazel-sudo/SillyTavern-BlackCat-Tamagotchi": {
+      "name": "Black Cat Tamagotchi / Чёрный кот-тамагочи",
+      "author": "Azazel",
+      "version": "1.2.1",
+      "homepage": null,
+      "description": "Black cat tamagotchi for SillyTavern: pixel UI, pet gauges, games and chat via any model / Чёрный кот-тамагочи для SillyTavern",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-16T03:53:07Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "mercazazel-sudo/SillyTavern-Coliseum": {
+      "name": "Колизей и Камелот",
+      "author": "Азазель",
+      "version": "0.5.0",
+      "homepage": null,
+      "description": "Coliseum and Camelot: two full visual styles for SillyTavern (windows, chat menu, helpers, palettes). Колизей и Камелот: два оформления для SillyTavern.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T05:29:43Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "mercazazel-sudo/SillyTavern-Dice-d20": {
+      "name": "Кубик d20",
+      "author": "Azazel",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "Physics-based 3D dice roller for SillyTavern: d4-d20, advantage/disadvantage, colours, size. Кубик d20 с физикой для SillyTavern.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-16T02:14:25Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "mercazazel-sudo/SillyTavern-Kadr": {
+      "name": "Кадр",
+      "author": "Azazel",
+      "version": "0.4.5",
+      "homepage": null,
+      "description": "Kadr (demo): world calendar, scene state, quest journal, relationships and map for SillyTavern roleplay. Кадр: демо-версия, будут доработки. Закулисье Сливы: https://github.com/lvslivnaya-dev/SillyTavern-Zakulisie",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T08:56:32Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "mercazazel-sudo/SillyTavern-PocketTavern": {
+      "name": "Pocket Tavern",
+      "author": "Azazel",
+      "version": "0.3.6",
+      "homepage": null,
+      "description": "A mobile interface for SillyTavern with two themes. Мобильный интерфейс для SillyTavern с двумя темами.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-28T08:28:16Z",
+      "archived": false,
+      "kind": "theme",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "mercazazel-sudo/SillyTavern-Pudrenitsa-Themes": {
+      "name": "Пудреница: цветовые доп.темы",
+      "author": "Азазель",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "Extra colour themes (Neon, Red/ladybug) for the Pudrenitsa SillyTavern extension. Цветовые доп.темы для Пудреницы.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-08T17:31:59Z",
+      "archived": false,
+      "kind": "unspecified",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "mereyabdenbekuly-ctrl/SillyTavern-CLODEx": {
+      "name": "CLODEx for SillyTavern",
+      "author": "CLODEx",
+      "version": "0.3.0",
+      "homepage": null,
+      "description": "CLODEx UI extension for SillyTavern: live models, image/video generation, voice and tools. MVP preview.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-11T04:12:05Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -15552,6 +17760,23 @@
       "langs": [],
       "inCatalog": false
     },
+    "minte69-cloud/st-theme-sets": {
+      "name": "Theme Sets (캐릭터별 테마·상태창)",
+      "author": "minte69-cloud",
+      "version": "1.2.4",
+      "homepage": null,
+      "description": "SillyTavern extension: per-character theme and status window regex sets",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-15T05:50:02Z",
+      "archived": false,
+      "kind": "unspecified",
+      "langs": [
+        "ko"
+      ],
+      "inCatalog": false
+    },
     "miputra/STPHE": {
       "name": "Silly-Tavern-Prompt-Hierarchy-Expanded (STPHE)",
       "author": "miputra",
@@ -15674,13 +17899,13 @@
     "mokimoko/SillyTavern-DynamicAudioRedux": {
       "name": "Dynamic Audio Redux",
       "author": "mokimoko",
-      "version": "1.0.0",
+      "version": "1.2.1",
       "homepage": null,
-      "description": "based on the original Dynamic Audio extension by the SillyTavern team — rebuilt around a single tabbed modal, AI tagging, and smarter playlist tools",
+      "description": "Background music for SillyTavern and TauriTavern, with emotion-based playback, AI tagging, and playlists.",
       "stars": 3,
       "forks": 0,
-      "issues": 2,
-      "lastCommit": "2026-09-06T20:20:34Z",
+      "issues": 0,
+      "lastCommit": "2026-12-01T15:29:19Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -15742,13 +17967,13 @@
     "mokimoko/SillyTavern-StoryManager": {
       "name": "Story Manager",
       "author": "asispecimen",
-      "version": "0.1.3",
+      "version": "0.1.5",
       "homepage": null,
       "description": "a SillyTavern extension that helps with the management of multiple chat files in the same storyline or universe",
       "stars": 6,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-09-26T17:37:55Z",
+      "lastCommit": "2026-12-01T15:13:06Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -15776,17 +18001,34 @@
     "mokimoko/SillyTavern-WordCount": {
       "name": "Word Count",
       "author": "mokimoko",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "homepage": null,
       "description": "simple word count extension for SillyTavern",
       "stars": 2,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-09-26T17:39:08Z",
+      "lastCommit": "2026-12-01T18:57:17Z",
       "archived": false,
       "kind": "extension",
       "langs": [
         "en"
+      ],
+      "inCatalog": false
+    },
+    "moleboxee/SillyTavern-GodMode": {
+      "name": "上帝之手 GodMode",
+      "author": "local",
+      "version": "4.10.10",
+      "homepage": null,
+      "description": "AI-driven SillyTavern cheat engine extension: 44+ features, Chinese UI (上帝之手)",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-13T22:37:09Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
       ],
       "inCatalog": false
     },
@@ -15957,6 +18199,23 @@
       "kind": "extension",
       "langs": [
         "zh"
+      ],
+      "inCatalog": false
+    },
+    "nanacorn/st-model-mirror": {
+      "name": "Model Mirror (Vertex → AI Studio)",
+      "author": "nanacorn",
+      "version": "1.0.1",
+      "homepage": null,
+      "description": "SillyTavern extension: copy Vertex AI model list (incl. models added by other extensions) into the Google AI Studio model list",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-19T05:23:49Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ko"
       ],
       "inCatalog": false
     },
@@ -16141,6 +18400,23 @@
       ],
       "inCatalog": false
     },
+    "noetypes/silly-teyvat-dist": {
+      "name": "Silly Teyvat",
+      "author": "Fan VN project",
+      "version": "0.69a",
+      "homepage": null,
+      "description": "Silly Teyvat extension; brings Genshin Impact inspired UI and mechanics to SillyTavern",
+      "stars": 28,
+      "forks": 2,
+      "issues": 0,
+      "lastCommit": "2026-11-16T14:59:22Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "noiribunny-max/SillyTavern-StoryDirector": {
       "name": "Story Director",
       "author": "noirbunny-max",
@@ -16200,6 +18476,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-11-21T23:30:59Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "nothingsuspiciousright/ST-Corvus-Dark-Academia-Engine": {
+      "name": "Corvus: Dark Academia Engine",
+      "author": "Ricebowl",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "SillyTavern Corvus Dark Academia Engine Extension",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-05T17:02:12Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -16474,7 +18767,7 @@
       "stars": 1,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-11-29T07:25:58Z",
+      "lastCommit": "2026-11-30T23:19:09Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -16522,8 +18815,8 @@
       "version": "1.1.1",
       "homepage": null,
       "description": "The future of AI roleplay",
-      "stars": 208,
-      "forks": 18,
+      "stars": 210,
+      "forks": 20,
       "issues": 8,
       "lastCommit": "2025-05-24T09:24:55Z",
       "archived": false,
@@ -16743,7 +19036,7 @@
       "version": "2.6.2",
       "homepage": null,
       "description": "AI-powered lorebook engine for SillyTavern. It retrieves relevant lore from your Obsidian vault using keyword matching and AI search, then injects it into context automatically.",
-      "stars": 96,
+      "stars": 97,
       "forks": 15,
       "issues": 13,
       "lastCommit": "2026-07-04T09:09:15Z",
@@ -16763,8 +19056,8 @@
       "stars": 41,
       "forks": 9,
       "issues": 1,
-      "lastCommit": "2026-11-10T05:47:22Z",
-      "archived": false,
+      "lastCommit": "2026-12-01T09:58:08Z",
+      "archived": true,
       "kind": "extension",
       "langs": [
         "en"
@@ -16897,7 +19190,7 @@
       "homepage": null,
       "description": "SillyTavern Telegram Connector 是一个为 SillyTavern 设计的扩展，允许用户通过 Telegram 与 SillyTavern 中的 AI 角色进行交互。该扩展建立了 SillyTavern 与 Telegram 机器人之间的桥接，使用户能够在移动设备上随时随地与他们喜爱的 AI 角色聊天。",
       "stars": 57,
-      "forks": 24,
+      "forks": 23,
       "issues": 3,
       "lastCommit": "2025-10-21T05:17:27Z",
       "archived": false,
@@ -16924,6 +19217,40 @@
       ],
       "inCatalog": false
     },
+    "qishuilalala/sillytavern-voice-mode": {
+      "name": "Voice Mode",
+      "author": "qishuilalala",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "SillyTavern 流式语音扩展：逐句朗读、AEC3 免提打断、角色音色映射与情感标签 DSL",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T04:11:20Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "quadrathix/SillyTavern-Instagram-UI": {
+      "name": "Instagram UI",
+      "author": "quadrathix",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "Instagram DM-style UI extension for SillyTavern: chat header, inbox screen, gradient bubbles and notification sounds",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-13T19:17:22Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "quiettent7560/SillyTavern-SimTracker2": {
       "name": "Silly Sim Tracker2",
       "author": "Prolix OCs",
@@ -16947,7 +19274,7 @@
       "version": "1.3.29",
       "homepage": null,
       "description": "",
-      "stars": 170,
+      "stars": 171,
       "forks": 27,
       "issues": 4,
       "lastCommit": "2026-11-16T00:53:07Z",
@@ -17141,6 +19468,40 @@
       "kind": "extension",
       "langs": [
         "en"
+      ],
+      "inCatalog": false
+    },
+    "ridaginz-web/Pocket-Familiar": {
+      "name": "Pocket Familiar",
+      "author": "ridaginz-web",
+      "version": "2.0.1",
+      "homepage": null,
+      "description": "🐾 Компактный чиби-тамагочи для SillyTavern (9 зверьков: 🦊🐰🐱🐉🐹🦈🐝🕷️🦉): прыгает на скакалке, мурчит от поглаживаний, реагирует на чат, спасает фразы из свайпов и собирает цитаты в скрапбук с PNG-открытками.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T17:41:30Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "ridaginz-web/st-cozy-vinyl": {
+      "name": "Cozy Vinyl Player",
+      "author": "ridaginz-web",
+      "version": "1.1.5",
+      "homepage": null,
+      "description": "🎵 A cozy interactive vinyl record player widget for SillyTavern with lo-fi synth & vinyl crackle.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-28T23:48:09Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
       ],
       "inCatalog": false
     },
@@ -17382,6 +19743,23 @@
       ],
       "inCatalog": false
     },
+    "ruoege49-ship-it/love-theme-manager": {
+      "name": "if love · 主题美化器",
+      "author": "if love",
+      "version": "0.4.6",
+      "homepage": null,
+      "description": "SillyTavern theme manager extension by if love",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-26T12:08:33Z",
+      "archived": false,
+      "kind": "unspecified",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "rustyorb/SillyTavern-CreativeStudio": {
       "name": "Creative Studio",
       "author": "rustyorb",
@@ -17474,7 +19852,7 @@
       "homepage": null,
       "description": "SillyTavern extension — real-time LLM token streaming to Qwen3-TTS via WebSocket. Speaks each sentence as it is generated.",
       "stars": 8,
-      "forks": 2,
+      "forks": 3,
       "issues": 1,
       "lastCommit": "2026-03-06T09:14:19Z",
       "archived": false,
@@ -17494,6 +19872,40 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2025-06-25T06:09:31Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "safdafang/SillyTavern-RuInflect": {
+      "name": "RuInflect: падежи и род для {{user}} и {{char}}",
+      "author": "safdafang",
+      "version": "0.2.0",
+      "homepage": null,
+      "description": "SillyTavern extension: Russian cases and gender for {{user}} and {{char}}. Declined names, gender-aware words, a hint for the model.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-08T10:52:01Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "safdafang/SillyTavern-RuMorph": {
+      "name": "RuMorph: русская морфология для лорбука",
+      "author": "safdafang",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "SillyTavern extension: Russian morphology for World Info (lorebook) keys. Every case, invented names, real word boundaries.",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-08T10:48:32Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -17567,6 +19979,125 @@
       "langs": [],
       "inCatalog": false
     },
+    "sasha07230001/ST-YG-IMAGE": {
+      "name": "YG · 插图师",
+      "author": "YG",
+      "version": "0.7.2",
+      "homepage": null,
+      "description": "SillyTavern 剧情配图扩展：柏宝绘全功能 + 中转站编译提示词链（正文 → CLIP → ComfyUI）",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-11T06:03:20Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "sasha07230001/dsh-purge-st": {
+      "name": "dsh-purge 破甲清洗",
+      "author": "HunYiSage (upstream dsh-purge) · SillyTavern port",
+      "version": "1.1.92",
+      "homepage": null,
+      "description": "dsh-purge 破甲提示词 · SillyTavern 移植版｜提示词注入层，含手机端加固与 Termux 安装说明",
+      "stars": 4,
+      "forks": 1,
+      "issues": 0,
+      "lastCommit": "2026-11-07T08:47:56Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "satsvi97/devils-night-modes": {
+      "name": "✦ DEVIL'S NIGHT MODES ✦",
+      "author": "Selena's Tavern",
+      "version": "1.3.3",
+      "homepage": null,
+      "description": "SillyTavern theme extension: six book modes for Penelope Douglas' Devil's Night series (Corrupt, Hideaway, Kill Switch, Punk 57, Conclave, Nightfall, Conclave, Punk 57).",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-12T00:30:40Z",
+      "archived": false,
+      "kind": "unspecified",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "satsvi97/lorebook-sync": {
+      "name": "✦ LOREBOOK SYNC ✦",
+      "author": "Selena",
+      "version": "0.12.3",
+      "homepage": null,
+      "description": "SillyTavern Lorebook Sync extension - Synchronize lorebooks, character cards, and personas with Notion",
+      "stars": 3,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T01:23:05Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "satsvi97/magic-aura": {
+      "name": "✦ MAGIC AURA ✦",
+      "author": "Selena",
+      "version": "0.8.1",
+      "homepage": null,
+      "description": "Scene atmosphere and weather overlay for SillyTavern - 17 scenes, sky, particles and mood above or under the chat. Inspired by Nimbus (Tavo). Made with love by Selena's Tavern.",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T01:25:48Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "satsvi97/scene-panel": {
+      "name": "✦ SCENE PANEL ✦",
+      "author": "satsvi97",
+      "version": "0.13.0",
+      "homepage": null,
+      "description": "Scene Panel for SillyTavern - calendar, place, time, weather, present characters, open threads and scene mood, updated by AI tags.",
+      "stars": 3,
+      "forks": 0,
+      "issues": 1,
+      "lastCommit": "2026-11-21T13:09:00Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "satsvi97/story-book": {
+      "name": "✦ STORY BOOK ✦",
+      "author": "Selena",
+      "version": "0.1.11",
+      "homepage": null,
+      "description": "SillyTavern extension: turns roleplay chats into illustrated chapters in Notion",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T22:59:55Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
     "scottmudge/SillyTavern-Paroli-TTS": {
       "name": "Paroli TTS",
       "author": "Scott Mudge",
@@ -17577,6 +20108,21 @@
       "forks": 0,
       "issues": 1,
       "lastCommit": "2024-05-14T19:22:14Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [],
+      "inCatalog": false
+    },
+    "sdsadadadbvnbvnb/SillyTavern-BrailleSpaces": {
+      "name": "Braille Spaces",
+      "author": "sdsadadadbvnbvnb",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "SillyTavern extension: braille blank (U+2800) spaces in the outgoing Chat Completion prompt for the last N messages, the whole chat or World Info, without breaking World Info key matching",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T13:18:38Z",
       "archived": false,
       "kind": "extension",
       "langs": [],
@@ -17656,7 +20202,7 @@
       "version": "1.8.3",
       "homepage": null,
       "description": "A SillyTavern extension providing a multi-tier memory and narrative context system for AI roleplay. Tracks character facts, relationship history, per-character knowledge and secrets, entity state, scene history, story arcs, and rolling summaries - extracted automatically so your AI stays coherent no matter how long the story runs.",
-      "stars": 79,
+      "stars": 80,
       "forks": 13,
       "issues": 3,
       "lastCommit": "2026-10-01T21:31:39Z",
@@ -17665,6 +20211,21 @@
       "langs": [
         "en"
       ],
+      "inCatalog": false
+    },
+    "seriamyouna/outfit-tracker": {
+      "name": "Outfit Tracker",
+      "author": "Custom",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "SillyTavern extension to track clothing states for active character cards and personas",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T23:18:41Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [],
       "inCatalog": false
     },
     "serioos/Franken-Swipe": {
@@ -17681,6 +20242,24 @@
       "kind": "extension",
       "langs": [
         "en"
+      ],
+      "inCatalog": false
+    },
+    "serioos/Free-Avatar-Crop": {
+      "name": "Free Avatar Crop",
+      "author": "serioos",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "A Silly Tavern extension that allows you to use original image dimensions, rather than only 2:3 aspect ratio pictures, as your persona or character avatar images. You can now use 9:16 full-resolution images or even free-style dimensions.",
+      "stars": 4,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-29T15:30:12Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en",
+        "eo"
       ],
       "inCatalog": false
     },
@@ -17903,6 +20482,23 @@
       ],
       "inCatalog": false
     },
+    "shayo-yoo/Loom": {
+      "name": "Loom",
+      "author": "Loom Project",
+      "version": "0.42.0",
+      "homepage": null,
+      "description": "Loom: a script-driven extension framework for SillyTavern",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-24T14:39:40Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "shijinkarusui/SillyTavern-Depth-Relocator": {
       "name": "Depth 提示词重排",
       "author": "Sakura no Hoshi",
@@ -18088,6 +20684,23 @@
       ],
       "inCatalog": false
     },
+    "siliconlotus/st-EyeMessage": {
+      "name": "EyeMessage",
+      "author": "siliconlotus",
+      "version": "0.0.10",
+      "homepage": null,
+      "description": "SillyTavern extension that draws texts, app messages, emails and other in-world objects from plain tags.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-23T02:19:12Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "siliconlotus/st-worldsapart": {
       "name": "WorldsApart",
       "author": "siliconlotus",
@@ -18174,6 +20787,40 @@
       ],
       "inCatalog": false
     },
+    "skizylll/bulk-lorebook-tools": {
+      "name": "Bulk Lorebook Tools",
+      "author": "skizy",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "Bulk operations for SillyTavern World Info: select many entries and copy/move them to another lorebook, or delete several at once.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-25T20:44:31Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
+    "skyt19/seal-extension": {
+      "name": "Seal Extension v1.0.0",
+      "author": "skyt19",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "Modern SillyTavern extension with staged prompt presets, theme system, and UI enhancements",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-21T15:43:49Z",
+      "archived": false,
+      "kind": "unspecified",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
     "smallmj/format-assistant": {
       "name": "格式助手",
       "author": "smallmj",
@@ -18206,6 +20853,23 @@
       "kind": "extension",
       "langs": [
         "en"
+      ],
+      "inCatalog": false
+    },
+    "smyz1987/MomentTheatre-Plus": {
+      "name": "瞬息SmYz版",
+      "author": "瞬息（原作）· 二改 SmYz",
+      "version": "1.3.22",
+      "homepage": null,
+      "description": "瞬息·番外小剧场 1.3.1 增强版｜二改自 Yulia0128/MomentTheatre（原作者：瞬息）",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-22T17:13:07Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
       ],
       "inCatalog": false
     },
@@ -18314,17 +20978,34 @@
     "soso454u/SillyTavern-Extension-Hot-Reload": {
       "name": "Extension Hot Reload / 扩展热更新",
       "author": "SillyTavern Community",
-      "version": "1.8.3",
+      "version": "2.0.0",
       "homepage": null,
       "description": "",
       "stars": 2,
       "forks": 0,
       "issues": 0,
-      "lastCommit": "2026-11-30T14:14:31Z",
+      "lastCommit": "2026-11-30T15:46:04Z",
       "archived": false,
       "kind": "extension",
       "langs": [
         "zh"
+      ],
+      "inCatalog": false
+    },
+    "speteai/SillyTavern-AIPG": {
+      "name": "AI Power Grid images and video",
+      "author": "speteai",
+      "version": "0.2.0",
+      "homepage": null,
+      "description": "AI Power Grid for SillyTavern: image and video generation extension and chat setup guide (community-built, unofficial)",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-19T19:10:16Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
       ],
       "inCatalog": false
     },
@@ -18343,6 +21024,38 @@
       "langs": [
         "en"
       ],
+      "inCatalog": false
+    },
+    "sr33sha/Sillytavern-Character-Expressions-Helper": {
+      "name": "Character Expressions Helper",
+      "author": "Sreesha",
+      "version": "2.1.1",
+      "homepage": null,
+      "description": "A small helper plugin to control the default character expressions extension in sillytavern. Needs my custom preset to work.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-21T07:52:22Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "sr33sha/Sillytavern-Message-Themer": {
+      "name": "SR Message Fixer",
+      "author": "Sreesha",
+      "version": "2.1.1",
+      "homepage": null,
+      "description": "A small theming extension to fix theming and ordering of trackers, for my custom preset",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-28T19:05:34Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [],
       "inCatalog": false
     },
     "sr33sha/Sillytavern-Per-Character-BG": {
@@ -18377,6 +21090,21 @@
       "langs": [
         "en"
       ],
+      "inCatalog": false
+    },
+    "srb3bq46/ST-RandomOutcome": {
+      "name": "Random outcome roller",
+      "author": "You",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "[personal use ST extension, not meant for reuse]",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-05-19T16:53:05Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [],
       "inCatalog": false
     },
     "ssdeanx/SillyTavern-extension": {
@@ -18562,6 +21290,38 @@
       ],
       "inCatalog": false
     },
+    "sureeyee/st-archive": {
+      "name": "档案 archive",
+      "author": "王北方",
+      "version": "0.33.0",
+      "homepage": null,
+      "description": "SillyTavern extension for the archive theme",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T17:36:03Z",
+      "archived": false,
+      "kind": "unspecified",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "susk0802-debug/SillyTavern-StoryMemory": {
+      "name": "Story Memory",
+      "author": "susk0802-debug, Claude",
+      "version": "0.2.0",
+      "homepage": null,
+      "description": "SillyTavern extension: rolling chat summary you can carry into new chats, separate connection profile for summaries, and a cap on messages sent to the LLM.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-19T08:21:52Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [],
+      "inCatalog": false
+    },
     "suyi1379-droid/st-discord-ui": {
       "name": "Discord UI Hybrid",
       "author": "suyi1379-droid",
@@ -18645,6 +21405,21 @@
       ],
       "inCatalog": false
     },
+    "tankisthuieglot-hue/sillytavern-custom-request-body": {
+      "name": "Custom Request Body",
+      "author": "Custom",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "SillyTavern extension to inject custom_request_body (JSON/YAML) and Gemini thinkingConfig overrides",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-13T17:14:30Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [],
+      "inCatalog": false
+    },
     "tankisthuieglot-hue/st-timed-lorebooks": {
       "name": "Timed Lorebooks",
       "author": "tankisthuieglot-hue",
@@ -18706,6 +21481,23 @@
       "forks": 3,
       "issues": 0,
       "lastCommit": "2026-09-20T18:13:47Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "tataboom1212-ops/wounds-status": {
+      "name": "Wounds & Status",
+      "author": "Claude",
+      "version": "1.0.0",
+      "homepage": null,
+      "description": "A silly tavern extension for Wounds and Status",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T16:53:52Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -18857,6 +21649,23 @@
       "forks": 1,
       "issues": 0,
       "lastCommit": "2026-07-20T18:11:55Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "thijsi123/sillytavern-preference-collector": {
+      "name": "Preference Collector",
+      "author": "local",
+      "version": "1.1.5",
+      "homepage": null,
+      "description": "SillyTavern extension: thumbs up/down + edits into a model-agnostic DPO/SFT/KTO dataset (one JSONL file, prompt capture, empty-reply negatives).",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-06T00:50:59Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -19066,6 +21875,23 @@
       ],
       "inCatalog": false
     },
+    "tranthaingan/Yikongjian": {
+      "name": "异空间",
+      "author": "你的名字",
+      "version": "1.4.0",
+      "homepage": null,
+      "description": "SillyTavern Extension - Yikongjian",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-29T10:13:23Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "treadyarnen-hue/SillyTavern-Wardrobe": {
       "name": "Wardrobe",
       "author": "Treaya",
@@ -19117,6 +21943,23 @@
       ],
       "inCatalog": false
     },
+    "tuxiu21/SillyTavern-Preset-Connections": {
+      "name": "预设对应连接",
+      "author": "tuxiu21",
+      "version": "0.2.1",
+      "homepage": null,
+      "description": "SillyTavern extension: automatically load a connection profile when selecting its bound preset",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-14T05:09:29Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "tvalladon/ST-GroupTriggerQueue": {
       "name": "Group Trigger Queue",
       "author": "tvalladon",
@@ -19147,6 +21990,40 @@
       "archived": false,
       "kind": "extension",
       "langs": [],
+      "inCatalog": false
+    },
+    "uers123/memory-agency": {
+      "name": "Memory & Autonomy Engine",
+      "author": "uers123",
+      "version": "1.0.1",
+      "homepage": null,
+      "description": "SillyTavern Memory & Autonomy Engine extension",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-09T04:10:31Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "uers123/st-card-writer-viewer": {
+      "name": "ST Card Writer Deep Role Engine",
+      "author": "uers123",
+      "version": "0.2.1",
+      "homepage": null,
+      "description": "SillyTavern worldbook card viewer extension",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-09T04:10:43Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
       "inCatalog": false
     },
     "ug776732-arch/npc-parallel": {
@@ -19234,16 +22111,33 @@
       ],
       "inCatalog": false
     },
+    "v1Ta44/ST-BaiBai-Mod": {
+      "name": "柏宝·改",
+      "author": "柏宝·改",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "SillyTavern independent auto-illustration extension (ST-BaiBai-Mod)",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-27T02:55:29Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "vadash/Extension-Summaryception": {
       "name": "Summaryception",
       "author": "Lodactio",
-      "version": "26.91.0",
+      "version": "26.96.0",
       "homepage": null,
       "description": "Sillytavern memory plug-in. Simpler = better",
       "stars": 42,
       "forks": 7,
       "issues": 1,
-      "lastCommit": "2026-11-30T00:30:32Z",
+      "lastCommit": "2026-12-01T14:04:51Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -19358,7 +22252,7 @@
       "version": "1.0.6",
       "homepage": null,
       "description": "A SillyTavern extension that lets you ask the AI questions out-of-character, interview any character directly, inject narrator events into the RP chat, attach files and images, and use quick-access shortcut buttons — all without interrupting your roleplay. Video demo https://youtu.be/CInJ8DgEYdI",
-      "stars": 9,
+      "stars": 10,
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-11-22T11:40:49Z",
@@ -19469,6 +22363,23 @@
       ],
       "inCatalog": false
     },
+    "wenzhenze/sillytavern-retry-429": {
+      "name": "429 自动重试",
+      "author": "Codex",
+      "version": "1.2.0",
+      "homepage": null,
+      "description": "SillyTavern extension that retries the current reply after HTTP 429 or Vertex AI resource exhaustion.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-28T12:57:07Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "werran2/SillyTavern-OpenVikingMemory": {
       "name": "OpenViking Memory",
       "author": "local",
@@ -19554,6 +22465,23 @@
       ],
       "inCatalog": false
     },
+    "whitewolf1223/SillyTavern-RP-Codex": {
+      "name": "RP Codex — Реестр персонажей",
+      "author": "ChatGPT",
+      "version": "0.1.0",
+      "homepage": null,
+      "description": "NPC registry extension for SillyTavern",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-24T08:15:55Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "ru"
+      ],
+      "inCatalog": false
+    },
     "whitewolf1223/chat-navigator": {
       "name": "Chat Navigator",
       "author": "Custom",
@@ -19568,6 +22496,23 @@
       "kind": "extension",
       "langs": [
         "en"
+      ],
+      "inCatalog": false
+    },
+    "wice2261-ux/SillyTavern-Character-Library": {
+      "name": "角色库",
+      "author": "Character Library contributors",
+      "version": "2.3.2",
+      "homepage": null,
+      "description": "SillyTavern 低内存角色库：按需加载、自动收回、收藏固定与基本角色卡管理。",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-21T14:44:24Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
       ],
       "inCatalog": false
     },
@@ -19761,13 +22706,47 @@
       ],
       "inCatalog": false
     },
+    "x007006wjm/FishDialogue-Next": {
+      "name": "Fish 对话音声 Next",
+      "author": "x007006wjm",
+      "version": "2.0.9",
+      "homepage": null,
+      "description": "SillyTavern Fish Audio TTS extension with independent sidecar LLM dialogue analysis (no worldbook/regex required)",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-12-01T14:46:15Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "x007006wjm/st-429-auto-retry": {
+      "name": "429 Auto Retry (Vertex / API)",
+      "author": "Custom Extension",
+      "version": "1.1.0",
+      "homepage": null,
+      "description": "429 Auto Retry frontend extension for TauriTavern / SillyTavern (Vertex AI & API)",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-20T12:54:25Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
     "xenofei/SillyTavern-ScenePulse": {
       "name": "ScenePulse",
       "author": "xenofei",
       "version": "6.27.20",
       "homepage": null,
       "description": "AI-powered scene intelligence extension for SillyTavern — tracks characters, relationships, quests, mood, and more in a real-time dashboard",
-      "stars": 24,
+      "stars": 25,
       "forks": 2,
       "issues": 10,
       "lastCommit": "2026-04-27T00:16:22Z",
@@ -19905,7 +22884,7 @@
       "homepage": null,
       "description": "SillyTavern extension",
       "stars": 1,
-      "forks": 1,
+      "forks": 2,
       "issues": 0,
       "lastCommit": "2026-11-12T09:47:43Z",
       "archived": false,
@@ -19979,6 +22958,57 @@
       "archived": false,
       "kind": "extension",
       "langs": [],
+      "inCatalog": false
+    },
+    "yayaya872/Extension-CastMemory": {
+      "name": "Cast Memory",
+      "author": "yayaya872",
+      "version": "2.7.0",
+      "homepage": null,
+      "description": "Long-term memory and character persistence for SillyTavern: stockpiled conversation summaries plus a character vault with its own storage and controlled injection.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-28T01:51:41Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "en"
+      ],
+      "inCatalog": false
+    },
+    "yeklow/yek-FateLoom": {
+      "name": "yek命运织机",
+      "author": "yek",
+      "version": "0.38.1",
+      "homepage": null,
+      "description": "SillyTavern 第三方扩展：自动发现/生成世界书角色 + 人物状态追踪 + Galgame 全屏演出（台词标注、立绘、表情、场景）",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-28T19:09:50Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "yelange123-maker/lost-grace-reader": {
+      "name": "Little Fish Reader",
+      "author": "Little Fish Reader",
+      "version": "0.3.63",
+      "homepage": null,
+      "description": "A dual-page reading extension for SillyTavern",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-20T07:40:03Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
       "inCatalog": false
     },
     "yexiaoxiaoye/mobile": {
@@ -20162,6 +23192,23 @@
       "forks": 0,
       "issues": 0,
       "lastCommit": "2026-10-17T07:07:30Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [
+        "zh"
+      ],
+      "inCatalog": false
+    },
+    "yueshanghei/st-illust-marker": {
+      "name": "插图标记自动配图",
+      "author": "illust-marker contributors",
+      "version": "2.0.0",
+      "homepage": null,
+      "description": "Marker-driven auto illustration for SillyTavern / TauriTavern. Plug-and-play image backends: relay, A1111, or Tavern's own SD.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-15T03:57:59Z",
       "archived": false,
       "kind": "extension",
       "langs": [
@@ -20403,6 +23450,21 @@
       ],
       "inCatalog": false
     },
+    "zhangjiaxin152535-cell/peach-memory": {
+      "name": "桃子记忆",
+      "author": "baiqi",
+      "version": "0.5.47",
+      "homepage": null,
+      "description": "桃子记忆（SillyTavern extension）",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "lastCommit": "2026-11-30T09:38:00Z",
+      "archived": false,
+      "kind": "extension",
+      "langs": [],
+      "inCatalog": false
+    },
     "zhangxp0324/SillyTavern-Sticker-Picker": {
       "name": "Sticker Picker",
       "author": null,
@@ -20443,7 +23505,7 @@
       "version": "1.17.10.1",
       "homepage": null,
       "description": "Using Template Syntax (EJS) in Prompt",
-      "stars": 539,
+      "stars": 541,
       "forks": 48,
       "issues": 1,
       "lastCommit": "2026-11-25T20:33:01Z",
